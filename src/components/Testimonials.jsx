@@ -2,11 +2,11 @@ import React from 'react';
 import { motion } from 'framer-motion';
 
 const testimonials = [
-  { quote: "An unparalleled eye for detail. Yashaswini Chandrappa elevates every campaign into pure art.", author: "Marie Claire, Editor in Chief" },
-  { quote: "Our brand identity was completely transformed. The agency's direction is nothing short of visionary.", author: "Maison de Luxe" },
-  { quote: "The absolute standard for modern elegance and high-end editorial representation.", author: "Independent Fashion Week" },
-  { quote: "A masterclass in editorial storytelling. Their touch brings a timeless quality to every piece.", author: "Vogue Creative Lab" },
-  { quote: "Defining the new era of high-fashion aesthetics with grace and power.", author: "Avenue Magazine" }
+  { quote: "Working with Yashaswini was an absolute revelation. Her styling brought an authentic yet incredibly modern luxury aesthetic to our label.", author: "Aditi Gowda" },
+  { quote: "The level of editorial precision and creative direction she brings is unmatched. She completely elevated our brand's visual storytelling.", author: "Meera Rajput" },
+  { quote: "A masterful eye for high-fashion styling. Yashaswini's curation seamlessly blends timeless Indian grace with contemporary global design.", author: "Priyanka Sen" },
+  { quote: "Her design direction is detailed and visionary. Every shoot is styled to absolute perfection, capturing true high-end elegance.", author: "Devika Nair" },
+  { quote: "From campaign concepts to styling execution, Yashaswini delivers pure sophistication. She is our go-to force for luxury collection launches.", author: "Sneha Gowda" }
 ];
 
 const Testimonials = () => {

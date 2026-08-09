@@ -33,7 +33,8 @@ const Navbar = () => {
   }, []);
 
   useEffect(() => {
-    setMobileMenuOpen(false);
+    const id = setTimeout(() => setMobileMenuOpen(false), 0);
+    return () => clearTimeout(id);
   }, [location.pathname]);
 
   const navLinks = [

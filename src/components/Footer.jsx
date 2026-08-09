@@ -10,24 +10,15 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="bg-luxury-charcoal border-t border-luxury-border w-full">
+    <footer className="bg-luxury-black border-t border-luxury-border w-full">
       {/* Top block */}
-      <div className="container mx-auto px-6 md:px-12 pt-16 md:pt-20 pb-12 flex flex-col items-center text-center gap-8">
-        {/* Logo */}
-        <div className="h-20 w-20 md:h-24 md:w-24 rounded-full overflow-hidden border border-luxury-gold/20 shadow-2xl flex items-center justify-center bg-luxury-black">
-          <img
-            src="/images/logo.png"
-            alt="Yashaswini Chandrappa"
-            className="h-full w-full object-cover scale-[1.2]"
-          />
-        </div>
-
-        {/* Brand name */}
-        <div>
-          <h2 className="font-serif text-2xl md:text-3xl text-luxury-white mb-2">Yashaswini Chandrappa</h2>
-          <p className="font-sans text-luxury-gold/70 text-[10px] tracking-[0.4em] uppercase">
-            Luxury Fashion &amp; Model Agency
-          </p>
+      <div className="container mx-auto px-6 md:px-12 pt-16 md:pt-20 pb-12 flex flex-col items-center text-center gap-6">
+        {/* Signature Logo */}
+        <div className="flex flex-col items-center justify-center select-none py-2 max-w-full overflow-visible">
+          <span className="font-signature text-5xl sm:text-6xl md:text-7xl lg:text-8xl text-luxury-gold tracking-[0.05em] leading-none drop-shadow-[0_2px_10px_rgba(212,175,55,0.3)] select-none antialiased px-8 py-2">
+            yaashaswini chaandrappa
+          </span>
+          <div className="w-[180px] sm:w-[260px] h-[1px] bg-gradient-to-r from-transparent via-luxury-gold/50 to-transparent mt-2"></div>
         </div>
 
         {/* Nav links — 2×2 on mobile, 1 row on desktop */}
@@ -53,7 +44,7 @@ const Footer = () => {
       <div className="container mx-auto px-6 md:px-12 py-8 flex flex-col sm:flex-row items-center justify-between gap-5">
         {/* Social Icons */}
         <div className="flex items-center gap-5">
-          <a href="#!" aria-label="Instagram" className="text-luxury-grey hover:text-luxury-gold transition-all duration-300 hover:scale-110">
+          <a href="https://www.instagram.com/label_yaashaswini_chaandrappa?igsh=OXhpbzhzZzY0bDgz" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="text-luxury-grey hover:text-luxury-gold transition-all duration-300 hover:scale-110">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
           </a>
           <a href="#!" aria-label="Facebook" className="text-luxury-grey hover:text-luxury-gold transition-all duration-300 hover:scale-110">

@@ -7,6 +7,11 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# Dev artifacts
+eslint.json
+eslint.txt
+error.log
+
 node_modules
 dist
 dist-ssr
